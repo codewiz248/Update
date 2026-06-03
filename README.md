@@ -1,2 +1,2 @@
 # Update
-explore github
+exploring github
